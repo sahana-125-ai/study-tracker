@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+users.json
+boards.json
+exams.json
+sessions.json
+uploads/
